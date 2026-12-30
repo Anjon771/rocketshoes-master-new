@@ -1,6 +1,6 @@
 # Ten Nine
 
-a shop for shoes with rockets It works on phones and computers.
+A shop for shoes with rockets. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
