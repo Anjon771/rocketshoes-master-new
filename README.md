@@ -1,58 +1,20 @@
-<h1 align="center"><img src="./.github/logo.svg" width=200px"/></h1>
+# Ten Nine
 
-<h3 align="center">Rocketshoes 👟</h3>
+a shop for shoes with rockets It works on phones and computers.
 
-<p align="center">“O que sabemos é uma gota. O que ignoramos é um oceano.”</p>
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-<p align="center">
-  <a href="#about">Sobre</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#install">Instalação</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#challenge">Desafios</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#technologies">Tecnologias</a>
-</p>
+## Run it
 
-## :speech_balloon: Sobre <a name="about"></a>
+Open `index.html` in a browser. There is nothing to install.
 
-> Desafio principal do segundo capítulo da trilha de React do Ignite.
+## Change it
 
-<br />
-<table>
-  <tr>
-    <td colspan="1">Desktop</td>
-  </tr>
-  <tr>
-    <td><img src="./.github/rocketshoes.gif" width=1000px /></td></td>
-  </tr>
-</table>
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-## :warning: Instalação <a name="install"></a>
+This is a demo. Orders are not sent anywhere.
 
-```bash
-# Instalar as dependências necessárias:
-$ yarn
+## Source
 
-# Iniciar o server:
-$ yarn server
-
-# Iniciar a aplicação:
-$ yarn start
-
-# Realizar testes:
-$ yarn test
-```
-
-## :triangular_flag_on_post: Desafio <a name="challenge"></a>
-
-> Aprimorar todos os conceitos envolvendo React.
->
-> - Total de 17 testes para conclusão do desafio.
-
-## :heavy_check_mark: Tecnologias <a name="technologies"></a>
-
-- [React](https://pt-br.reactjs.org/)
-- [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-- [TypeScript](https://www.typescriptlang.org/)
-
----
-
-by [Douglas Scaini](https://www.github.com/douglasscaini) ❤️
+Based on RocketShoes. The page, styles and scripts were rewritten; the pictures were drawn for this version.
